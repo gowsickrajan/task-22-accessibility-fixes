@@ -1,0 +1,15 @@
+{
+  "name": "task-22-accessibility-fixes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student registration page used to audit and fix accessibility issues with axe-core",
+  "scripts": {
+    "serve": "node server.mjs",
+    "a11y": "node tests/check-a11y.mjs",
+    "test": "node --test tests/a11y.test.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.2",
+    "playwright-core": "^1.50.0"
+  }
+}

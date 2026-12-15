@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-wrapper">
+      <section class="registration-card" aria-labelledby="pageTitle">
+        <header class="card-header">
+          <img
+            src="banner.svg"
+            alt="Student Registration Portal banner for Academic Year 2026-2027 enrollment"
+            class="portal-banner"
+          />
+          <div class="title-row">
+            <h1 id="pageTitle" class="page-title">Register as a Student</h1>
+            <button
+              type="button"
+              id="infoBtn"
+              class="icon-btn"
+              aria-label="Registration help"
+              aria-expanded="false"
+              aria-controls="helpText"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                <path
+                  d="M9.5 9.25a2.5 2.5 0 0 1 5 .5c0 1.5-2.5 2-2.5 3.5"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <circle cx="12" cy="17" r="1.2" fill="currentColor" />
+              </svg>
+            </button>
+          </div>
+          <p class="subtitle">Fill in your details below to complete course registration.</p>
+          <p id="helpText" class="help-text" hidden>
+            Use your official college email address and select your primary department.
+          </p>
+          <p class="required-note">
+            Fields marked with <span class="required-mark" aria-hidden="true">*</span> are required.
+          </p>
+        </header>
+
+        <form id="registrationForm" novalidate>
+          <div class="field-group">
+            <label for="fullName" class="field-title">
+              Full Name <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              id="fullName"
+              name="fullName"
+              type="text"
+              autocomplete="name"
+              placeholder="e.g., Ananya Raman"
+              required
+              aria-required="true"
+            />
+            <span id="fullName-error" class="field-error" hidden></span>
+          </div>
+
+          <div class="field-group">
+            <label for="email" class="field-title">
+              Student Email <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="e.g., name@college.edu"
+              required
+              aria-required="true"
+            />
+            <span id="email-error" class="field-error" hidden></span>
+          </div>
+
+          <div class="field-group">
+            <label for="department" class="field-title">
+              Department <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <select
+              id="department"
+              name="department"
+              required
+              aria-required="true"
+            >
+              <option value="">Select department</option>
+              <option value="CSE">Computer Science and Engineering</option>
+              <option value="ECE">Electronics and Communication</option>
+              <option value="IT">Information Technology</option>
+            </select>
+            <span id="department-error" class="field-error" hidden></span>
+          </div>
+
+          <div class="field-group">
+            <label for="registerNumber" class="field-title">
+              Register Number <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              id="registerNumber"
+              name="registerNumber"
+              type="text"
+              placeholder="e.g., CS202601"
+              required
+              aria-required="true"
+            />
+            <span id="registerNumber-error" class="field-error" hidden></span>
+          </div>
+
+          <div
+            id="formFeedback"
+            class="feedback"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            hidden
+          ></div>
+
+          <button type="submit" class="submit-btn">Submit Registration</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

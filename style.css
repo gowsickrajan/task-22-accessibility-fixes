@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+/* Visible keyboard focus ring for all interactive elements (WCAG 2.4.7). */
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+}
+
+.registration-card {
+  width: 100%;
+  max-width: 560px;
+  background-color: #ffffff;
+  border: 1px solid #94a3b8;
+  border-radius: 14px;
+  padding: 1.75rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.portal-banner {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #0f172a;
+}
+
+.icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #64748b;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.icon-btn:hover {
+  background-color: #e2e8f0;
+}
+
+.subtitle {
+  margin: 0.4rem 0 0.5rem;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.required-note {
+  margin: 0 0 1.2rem;
+  color: #475569;
+  font-size: 0.88rem;
+}
+
+.required-mark {
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.help-text {
+  margin: 0 0 0.9rem;
+  padding: 0.75rem;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  color: #334155;
+  font-size: 0.9rem;
+}
+
+.field-group {
+  margin-bottom: 1rem;
+}
+
+.field-title {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #0f172a;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #64748b;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"] {
+  border-color: #b91c1c;
+  background-color: #fef2f2;
+}
+
+.field-error {
+  display: block;
+  margin-top: 0.35rem;
+  color: #b91c1c;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.field-error[hidden] {
+  display: none;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #1e40af;
+}
+
+.feedback {
+  margin-bottom: 1rem;
+  padding: 0.8rem 0.95rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.feedback--error {
+  background-color: #fef2f2;
+  border: 1px solid #b91c1c;
+  color: #991b1b;
+}
+
+.feedback--success {
+  background-color: #f0fdf4;
+  border: 1px solid #166534;
+  color: #14532d;
+}
+
+@media (max-width: 520px) {
+  .registration-card {
+    padding: 1.2rem;
+  }
+}
